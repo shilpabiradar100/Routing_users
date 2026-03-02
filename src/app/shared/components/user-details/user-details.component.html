@@ -1,0 +1,10 @@
+<div class="card">
+    <div class="card-body">
+        <h4>{{persons.name}}</h4>
+        <p>{{persons.role}}</p>
+        <div>
+            <button routerLink="edit" class="btn btn-sm btn-outline-info mr-3">Edit</button>
+            <button (click)="onRemove()" class="btn btn-sm btn-outline-danger">Remove</button>
+        </div>
+    </div>
+</div>

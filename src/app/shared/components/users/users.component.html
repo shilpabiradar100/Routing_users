@@ -1,0 +1,15 @@
+<div class="row">
+    <div class="col-md-12 text-right">
+<button routerLink="/users/adduser" class="btn-sm btn-outline-info">Add User</button>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+<ul class="list-group">
+    <li class="list-group-item"[routerLink]="[person.id]" *ngFor="let person of persons">
+{{person.name}}
+    </li>
+</ul>
+    </div>
+</div>
